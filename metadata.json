@@ -1,0 +1,6 @@
+{
+  "name": "Coffea Coffee Shop Website",
+  "description": "A coffee shop landing page based on a design mockup.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
